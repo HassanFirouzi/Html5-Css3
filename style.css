@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: beige;
+    padding: 9px 15px;
+}
+header .logo img{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+
+header nav{
+    display: flex;
+    gap: 10px;
+}
+
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+
+
+.wrapper{
+    display: flex;
+    margin-bottom: 20px;
+    /* flex-wrap: wrap; */
+    row-gap: 20px;
+}
+
+/* ^ FLEXBOX YAPISINDA ELEMENT KOMUTLARI */
+
+.box{
+    background-color: red;
+    text-align: center;
+}
+
+.box-1{
+    background-color: blue;
+    flex: 1;
+}
+
+.box-2{
+    background-color: yellow;
+    flex: 1;
+}
+
+.box-3{
+    background-color: green;
+    flex: 1;
+}
+
+.box-4{
+    background-color: orange;
+    flex: 1;
+}
+
+.box-5{
+    flex: 1;
+}
+
+
+
+/* ^ flex-basis */
+
+
+.box-6{
+    flex-basis: 30%;
+    margin: auto;
+}
+
+.box-7{
+    flex-basis: 30%;
+    margin: auto;
+}
+
+.box-8{
+    flex-basis: 30%;
+    margin: auto;
+}
+
+
+
+
+/* ^ flex-grow mantığı */
+
+
+.fg-1{
+    flex-basis: 100px;
+    flex-grow: 1;
+}
+
+.fg-2{
+    flex-basis: 100px;
+    flex-grow: 4;
+    background-color: yellow;
+}
+
+
+/* ^ flex-shrink */
+
+
+.fs-1{
+    flex-basis: 200px;
+    flex-shrink: 1;
+}
+
+.fs-2{
+    flex-basis: 200px;
+    flex-shrink: 4;
+    background-color: rgb(60, 255, 0);
+}
